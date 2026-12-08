@@ -63,7 +63,9 @@ create table matches (
 insert ignore into interesses (nome) values
 ('música'), ('filmes'), ('séries'), ('viagens'), ('culinária'),
 ('esportes'), ('academia'), ('leitura'), ('games'), ('tecnologia'),
-('fotografia'), ('animais'), ('dança'), ('arte'), ('natureza');
+('fotografia'), ('animais'), ('dança'), ('arte'), ('natureza'), ('lego'),
+('cosplay'), ('karaoke'), ('poesia'), ('outros');  
+
 
 select id, nome, email, genero, cidade, estado, status from usuarios;
 select id, nome, email, senha from usuarios;
